@@ -1,0 +1,12 @@
+@"
+cryptography
+minio
+python-dotenv
+pytest
+streamlit
+pandas
+numpy
+plotly
+psutil
+scipy
+"@ | Set-Content requirements.txt
