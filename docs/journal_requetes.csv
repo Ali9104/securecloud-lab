@@ -1,1 +1,5 @@
 date,base,requete,filtres,nb_resultats,nb_retenus,remarques
+2026-12-12,Recherche web generale (a REFAIRE sur Google Scholar/IEEE/ACM/ScienceDirect),authenticated encryption AES-GCM ChaCha20-Poly1305 performance benchmark,aucun,6,0,Surtout documentation de bibliotheques/etudiants/blogs = litterature grise; eBAEAD gardee comme reference methodologique
+2026-12-12,Recherche web generale (a REFAIRE sur Google Scholar/IEEE/ACM/ScienceDirect),client-side encryption cloud storage performance evaluation overhead paper,aucun,7,3,Henziger & Carlsson (2 articles) et Lamassu retenus
+2026-12-12,Recherche web generale (a REFAIRE sur Google Scholar/IEEE/ACM/ScienceDirect),comparative analysis AES-GCM ChaCha20-Poly1305 encryption time throughput file size journal,aucun,7,2,Article MDPI 2026 retenu; Prisec II (arXiv) a verifier; blogs et memoires non evalues par les pairs exclus
+2026-12-12,Recherche web generale (a REFAIRE sur Google Scholar/IEEE/ACM/ScienceDirect),MinIO object storage encryption performance evaluation upload download time AES,aucun,7,1,Lackschewitz et al. (NHR2022) retenu pour la perf. du stockage objet; plaquettes commerciales exclues
