@@ -1,0 +1,1 @@
+campaign_id,run_id,algorithme,taille_octets,taille_mo,taille_stockee_octets,surcout_octets,repetition,operation,temps_crypto_ms,temps_io_ms,temps_total_ms,cpu_pct,ram_mo,statut,erreur,nettoyage_ok

@@ -1,0 +1,50 @@
+{
+  "parametres": {
+    "algos": [
+      "NONE",
+      "AES-128-GCM",
+      "AES-256-GCM",
+      "ChaCha20-Poly1305"
+    ],
+    "sizes_mb": [
+      1.0,
+      10.0,
+      100.0
+    ],
+    "repetitions": 30,
+    "warmup_per_configuration": 3,
+    "seed": 42,
+    "campaign_id": "dfc852d0185740d38bd4af70dd2dd026"
+  },
+  "parametres_interface": {},
+  "environnement": {
+    "date_utc": "2026-12-19T10:49:52.805590+00:00",
+    "os": "Windows-10-10.0.26300-SP0",
+    "architecture": "AMD64",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "coeurs_physiques": 4,
+    "coeurs_logiques": 8,
+    "acceleration_aes_ni": "unknown",
+    "ram_totale_gio": 7.79,
+    "python": "3.11.9",
+    "cryptography": "51.0.1",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "psutil": "7.2.2",
+    "minio_sdk": "7.2.20",
+    "stockage": "MinIO",
+    "methode_temps": "perf_counter_ns; crypto and object transfer",
+    "methode_cpu": "Process CPU time / elapsed time * 100; 100 percent represents one logical CPU",
+    "methode_ram": "Instantaneous process RSS after each operation; not peak memory; MinIO excluded",
+    "methode_integrite": "SHA-256 and original size, outside timing",
+    "methode_chauffe": "Warmup per algorithm and file size",
+    "gestion_cles": "Fresh key per encrypted trial; key generation outside timing"
+  },
+  "nombre_lignes": 720,
+  "nombre_essais": 360,
+  "statuts": {
+    "ok": 720
+  },
+  "nettoyage_complet": true,
+  "csv_sha256": "0f45a5fc9fd8c89f7eae28666efceeff2c89c8af5166958ad12c21831fb83952"
+}
