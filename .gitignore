@@ -1,13 +1,22 @@
-@"
+# Python environments
 .venv/
 venv/
+
+# Python cache
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Environment variables
 .env
+
+# Local databases
 *.db
 *.sqlite3
-.pytest_cache/
+
+# IDE
 .vscode/
+
+# Local data and cryptographic keys
 data/
 keys/
-"@ | Set-Content .gitignore
